@@ -5,7 +5,7 @@
 These **5 people** from the [main index](index.md) have a public link to the Arab world:
 
 | Name | Field |
-|---|---|---|
+|---|---|
 | [Hesham Omran](#hesham-omran) | Analog and mixed-signal |
 | [Muhammad Aldacher](#muhammad-aldacher) | Analog and mixed-signal |
 | [Ahmed Abdelazeem](#ahmed-abdelazeem) | Physical design |
