@@ -4,6 +4,8 @@
 
 Each entry in the [main index](index.md) has one score out of 100. The minimum to be listed is 70.
 
+*Everyone here is recommended. The score only reflects public material, experience and reach. It is not a rating of the person.*
+
 ## The Three Factors
 
 | Factor | Weight | Based on |
