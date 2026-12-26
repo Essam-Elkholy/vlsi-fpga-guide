@@ -29,8 +29,6 @@ Want to add something? **Open a pull request and I will accept it.** You can add
 2. Edit the file you want, and keep the same format.
 3. Open a pull request with a short note about what you added.
 
-Not sure how? Open an issue with the link instead. If you are listed here and want a change or removal, open an issue too.
-
 ## Credits
 
 - [Sources for FPGA and VLSI Design](https://github.com/siriusm46/Sources-for-FPGA-and-VLSI-Design) by siriusm46: part of the [sources](sources.md) list.
