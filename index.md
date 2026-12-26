@@ -21,8 +21,6 @@ A worldwide index of people who share useful VLSI material (**168 entries**), wi
 
 More: [Channels and Community Resources](#channels-and-community-resources) · [Corrections](#corrections) · [Credits](#credits)
 
-Entries are sorted by score inside each category. Public reach and Activity appear only when public information was found.
-
 ## RTL and FPGA Design
 
 ### Indranil Sengupta
