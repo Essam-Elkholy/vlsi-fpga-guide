@@ -2,7 +2,7 @@
 
 [Home](README.md) · [People index](index.md)
 
-These **5 people** from the [main index](index.md) have a public link to the Arab world: where they work or studied, or the language they post in. It is not a statement about nationality.
+These **5 people** from the [main index](index.md) have a public link to the Arab world:
 
 | Name | Field | Score |
 |---|---|---|
