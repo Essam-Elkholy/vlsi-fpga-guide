@@ -1339,7 +1339,6 @@ Entries are sorted by score inside each category. Public reach and Activity appe
 
 ## Channels and Community Resources
 
-These are not people, so they have no score.
 
 - [Verification Academy](https://verificationacademy.com/) - UVM, formal and coverage courses
 - [ChipVerify](https://www.chipverify.com/) - Verilog, SystemVerilog and UVM tutorials
