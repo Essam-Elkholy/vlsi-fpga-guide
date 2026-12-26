@@ -20,6 +20,7 @@ A worldwide index of people who share useful VLSI material (**168 entries**), wi
 | [Semiconductor Industry](#semiconductor-industry) | 8 |
 
 More: [Channels and Community Resources](#channels-and-community-resources) · [Corrections](#corrections) · [Credits](#credits)
+
 *Everyone here is recommended. The score only reflects public material, experience and reach. It is not a rating of the person.*
 
 ## RTL and FPGA Design
