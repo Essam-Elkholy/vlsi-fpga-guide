@@ -2,7 +2,7 @@
 
 [Home](README.md) · [People index](index.md)
 
-Use this page if you are following a roadmap and want to know **where to study each topic**. It has 93 sources from the [main index](index.md).
+Use this page if you are following a roadmap and want to know **where to study each topic**. It has 92 sources from the [main index](index.md).
 
 ## How to Read This Page
 
@@ -23,7 +23,7 @@ Use this page if you are following a roadmap and want to know **where to study e
 | [Open-Source Silicon and EDA](#open-source-silicon-and-eda) | 8 |
 | [Analog, Mixed-Signal and RF](#analog-mixed-signal-and-rf) | 15 |
 | [PCB Design](#pcb-design) | 6 |
-| [Semiconductor Industry](#semiconductor-industry) | 7 |
+| [Semiconductor Industry](#semiconductor-industry) | 6 |
 
 ## RTL and FPGA Design
 
@@ -48,7 +48,7 @@ Use this page if you are following a roadmap and want to know **where to study e
 | 15 | [Eli Billauer](https://www.01signal.com/) | Timing constraints, clocking, resets and CDC | Guides | Free | Intermediate |
 | 16 | [Janakiraman V.](https://nptel.ac.in/courses/108106158) | Digital IC Design, from transistors to arithmetic circuits | Video course | Free | Intermediate |
 | 17 | [Jonas Julian Jensen](https://vhdlwhiz.com/) | VHDL from the basics to testbenches | Tutorials | Free and paid | Beginner |
-| 18 | [Kuruvilla Varghese](https://nptel.ac.in/courses/117/108/117108040/) | Digital System Design with PLDs and FPGAs | Video course | Free | Intermediate |
+| 18 | [Kuruvilla Varghese](https://nptel.ac.in/courses/117108040) | Digital System Design with PLDs and FPGAs | Video course | Free | Intermediate |
 | 19 | [Adam Taylor](https://www.hackster.io/adam-taylor) | Real FPGA projects with write-ups | Projects | Free | Intermediate |
 | 20 | [Zhiru Zhang](https://www.csl.cornell.edu/courses/ece6775/index.html) | High-level synthesis slides and labs | Course material | Free | Advanced |
 
@@ -81,7 +81,7 @@ Use this page if you are following a roadmap and want to know **where to study e
 
 | # | Who | What you learn | Type | Access | Level |
 |---|---|---|---|---|---|
-| 1 | [Adam (Adi) Teman](https://www.eng.biu.ac.il/temanad/digital-vlsi-design/) | Complete Digital VLSI Design course, RTL to sign-off | Video course | Free | Beginner to advanced |
+| 1 | [Adam (Adi) Teman](https://enicslabs.com/academic-courses/dvd-english/) | Complete Digital VLSI Design course, RTL to sign-off | Video course | Free | Beginner to advanced |
 | 2 | [Sneh Saurabh](https://nptel.ac.in/courses/108106191) | VLSI Design Flow: RTL to GDS | Video course | Free | Beginner to intermediate |
 | 3 | [Christopher Batten](https://www.csl.cornell.edu/courses/ece5745/handouts.html) | Complex Digital ASIC Design: hands-on synthesis and layout | Tutorials | Free | Intermediate |
 | 4 | [Rob A. Rutenbar](https://www.coursera.org/learn/vlsi-cad-logic) | VLSI CAD: how the tools work inside | Online course | Coursera terms | Intermediate to advanced |
@@ -90,11 +90,11 @@ Use this page if you are following a roadmap and want to know **where to study e
 | 7 | [Tsung-Wei Huang](https://github.com/tsung-wei-huang/ece5960-physical-design) | Physical design algorithms, with programming work | Course material | Free | Advanced |
 | 8 | [Sung Kyu Lim](https://limsk.ece.gatech.edu/book/slides.htm) | Partitioning, floorplanning, placement and routing by example | Slides | Free | Advanced |
 | 9 | [Bishnu Prasad Das](https://nptel.ac.in/courses/108107380) | VLSI Physical Design with Timing Analysis | Video course | Free | Intermediate |
-| 10 | [Yao-Wen Chang](http://cc.ee.ntu.edu.tw/~ywchang/Courses/EDA/lec1.pdf) | Design automation lecture notes | Lecture notes | Free | Advanced |
+| 10 | [Yao-Wen Chang](http://cc.ee.ntu.edu.tw/~ywchang/Courses/EDA/lec5.pdf) | Partitioning and placement, then [routing](http://cc.ee.ntu.edu.tw/~ywchang/Courses/EDA/lec6.pdf) | Lecture notes | Free | Advanced |
 | 11 | [Andrew B. Kahng](https://vlsicad.ucsd.edu/) | OpenROAD papers and talks | Papers | Free | Advanced |
 | 12 | [Rashid Iqbal](https://chipdesignrashid.github.io/chip-design-website/) | STA, timing sign-off and RTL-to-GDSII lessons | Lessons | Free | Intermediate |
 | 13 | [Swasti Pujari](https://ivlsi.com/static-timing-analysis-sta-in-vlsi/) | STA with worked OCV and CRPR examples | Article | Free | Intermediate |
-| 14 | [Sanjay Vidhyadharan](https://sanjayvidhyadharan.in/wp-content/uploads/2023/08/Lec-05_STA-1.pdf) | Advanced VLSI Design notes, including STA | Lecture notes | Free | Intermediate |
+| 14 | [Sanjay Vidhyadharan](https://sanjayvidhyadharan.in/wp-content/uploads/2023/08/Lec-05_STA-1.pdf) | One lecture on static timing analysis | Slides | Free | Intermediate |
 | 15 | [Ahmed Abdelazeem](https://github.com/abdelazeem201) | Physical design slides and flow scripts | Slides and code | Free | Beginner to intermediate |
 
 ## Design for Test (DFT)
@@ -105,9 +105,9 @@ Use this page if you are following a roadmap and want to know **where to study e
 |---|---|---|---|---|---|
 | 1 | [James Chien-Mo Li](https://cc.ee.ntu.edu.tw/~cmli/VLSItesting/) | VLSI Testing: fault models, ATPG, BIST and compression | Video course, notes and code | Free | Intermediate to advanced |
 | 2 | [Santanu Chattopadhyay](https://nptel.ac.in/courses/117105137) | Digital VLSI Testing: scan, ATPG, BIST and compression | Video course | Free | Beginner to intermediate |
-| 3 | [Vishwani D. Agrawal](https://www.eng.auburn.edu/~agrawvd/COURSE/SHORT/Day1.ppt) | Design for Testability: Theory and Practice | Slides | Free | Intermediate |
-| 4 | [Santosh Biswas](https://nptel.ac.in/courses/106/103/106103016/) | VLSI Design Verification and Test | Video course | Free | Intermediate |
-| 5 | [Virendra Singh](https://www.ee.iitb.ac.in/~viren/Courses/2012/EE709/Lecture1-Introduction.pdf) | VLSI testing and verification lectures | Slides | Free | Intermediate |
+| 3 | [Vishwani D. Agrawal](https://www.eng.auburn.edu/~agrawvd/COURSE/SHORT/Day1.ppt) | Design for Testability: Theory and Practice (day 1 of the course) | Slides | Free | Intermediate |
+| 4 | [Santosh Biswas](https://nptel.ac.in/courses/106103116) | Design Verification and Test of Digital VLSI Circuits | Video course | Free | Intermediate |
+| 5 | [Virendra Singh](https://www.ee.iitb.ac.in/~viren/Courses/2012/EE709.htm) | Testing and verification of VLSI circuits, 28 lectures | Slides | Free | Intermediate |
 | 6 | [Ankit (VLSI with Ankit)](https://vlsiwithankit.substack.com/) | Step-by-step DFT roadmap and weekly posts | Newsletter | Free posts | Beginner |
 
 This field has fewer strong free sources. The [DFT Engineering Blog Series](https://vlsi-praveen.github.io/dft-blog/) is a good extra introduction.
@@ -142,9 +142,9 @@ This field has fewer strong free sources. The [DFT Engineering Blog Series](http
 | 7 | [Nagendra Krishnapura](https://nptel.ac.in/courses/108106084) | Analog Circuits | Video course | Free | Beginner to intermediate |
 | 8 | [Shanthi Pavan](https://nptel.ac.in/courses/117106148) | Circuit Analysis for Analog Designers | Video course | Free | Intermediate to advanced |
 | 9 | [Ali Niknejad](https://rfic.eecs.berkeley.edu/courses/ee242/index.html) | RF and communication circuits | Lectures and slides | Free | Advanced |
-| 10 | [Hesham Omran](https://www.youtube.com/playlist?list=PLMSBalys69yzvAKErDt7tT7O-iIKPlOCP) | Analog and digital IC lectures | Video course | Free | Beginner to intermediate |
+| 10 | [Hesham Omran](https://www.youtube.com/playlist?list=PLMSBalys69yzp1vrmnYAmpRFiptbuGuaj) | Analog IC Design, part 1: 79 lectures | Video course | Free | Beginner to intermediate |
 | 11 | [Muhammad Aldacher](https://github.com/muhammadaldacher#study-material) | Study roadmap: basics, PLL, ADC, LDO, RF and SerDes | Reading list and projects | Free | Beginner to advanced |
-| 12 | [R. S. Ashwin Kumar](https://home.iitk.ac.in/~ashwinrs/2024_EE613A.html) | High-frequency analog and mixed-signal circuits | Video course | Free | Advanced |
+| 12 | [R. S. Ashwin Kumar](https://home.iitk.ac.in/~ashwinrs/teaching.html) | Analog, high-frequency and mixed-signal IC courses, all recorded | Video courses | Free | Intermediate to advanced |
 | 13 | [Aravindhan R](https://analoglayoutartist.github.io/) | Analog layout explained visually | Lessons | Free | Beginner |
 | 14 | [Hiu Yung Wong](https://www.youtube.com/playlist?list=PLnK6MrIqGXsIl_b6LzFQgzM2ME4QO9LWK) | High-speed CMOS circuits | Video course | Free | Intermediate |
 | 15 | [Tejas Ketkar](https://www.youtube.com/@TejasKetkar) | Circuit intuition and research papers explained | Videos | Free | Intermediate |
@@ -172,4 +172,3 @@ This field has fewer strong free sources. The [DFT Engineering Blog Series](http
 | 4 | [Austin Lyons](https://newsletter.chipstrat.com/about) | Chiplets, GPU networking and chip strategy | Newsletter | Free and paid | Intermediate |
 | 5 | [Doug O'Laughlin](https://www.fabricatedknowledge.com) | Semiconductor business explained | Newsletter | Free and paid | Intermediate |
 | 6 | [Daniel Nenni](https://semiwiki.com) | SemiWiki articles and forum | Articles | Free | Intermediate |
-| 7 | [Kumar Priyadarshi](https://techovedas.com/) | Short semiconductor and VLSI explainers | Articles | Free | Beginner |
