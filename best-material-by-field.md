@@ -39,7 +39,7 @@ Use this page if you are following a roadmap and want to know **where to study e
 | 6 | [Dan Gisselquist](https://zipcpu.com/tutorial/) | Verilog with formal verification, then AXI and CDC | Tutorials | Free | Intermediate |
 | 7 | [Clifford E. Cummings](https://www.paradigm-works.com/technical-library) | Classic papers on CDC, asynchronous FIFOs, resets and FSMs | Papers | Login may be needed | Advanced |
 | 8 | [Bruno Levy](https://github.com/BrunoLevy/learn-fpga) | From a blinking LED to a RISC-V CPU, step by step | Project course | Free | Beginner to intermediate |
-| 9 | [Steve Hoover](https://www.edx.org/learn/design/the-linux-foundation-building-a-risc-v-cpu-core) | Build a RISC-V CPU core in the browser | Online course | Free | Beginner to intermediate |
+| 9 | [Steve Hoover](https://github.com/stevehoover/LF-Building-a-RISC-V-CPU-Core-Course/blob/main/course.md) | Build a RISC-V CPU core in the browser | Online course | Free | Beginner to intermediate |
 | 10 | [Simon Southwell](https://github.com/wyvernSemi/Articles) | Long articles on PCIe, co-simulation and processor design | Articles | Free | Advanced |
 | 11 | [Ryan Kastner](https://kastner.ucsd.edu/hlsbook/) | Parallel Programming for FPGAs, a complete HLS book | Book | Free | Advanced |
 | 12 | [Charles Eric LaForest](https://fpgacpu.ca/) | Reusable design elements with explained code | Code library | Free | Intermediate |
