@@ -21,7 +21,7 @@ The strongest starting points in each field. For a longer list, see [Best Materi
 
 | Field | Source | Why it is here |
 |---|---|---|
-| Digital design | [Digital Design and Computer Architecture](https://pages.hmc.edu/harris/ddca/ddcarv.html) | Free slides, labs and videos for the RISC-V edition of the book |
+| Digital design | [Digital Design and Computer Architecture](https://pages.hmc.edu/harris/ddca/ddca2e.html) | Free slides, labs and videos for the book |
 | Digital design | [HDLBits](https://hdlbits.01xz.net/wiki/Main_Page) | Verilog exercises checked in your browser |
 | Digital design | [Nand to Tetris](https://www.nand2tetris.org/) | Build a full computer from simple gates |
 | FPGA | [Nandland](https://nandland.com/) | Beginner Verilog, VHDL and FPGA lessons |
@@ -40,7 +40,7 @@ The strongest starting points in each field. For a longer list, see [Best Materi
 
 | Field | Source | Why it is here |
 |---|---|---|
-| Digital design | [Digital Design, Dr. Waleed A. Yousef](https://www.youtube.com/playlist?list=PLoK2Lr1miEm8b6Vv5zAfsbMEPZ1C7fCQw) | Logic and circuit design from the start (Arabsera) |
+| Digital design | [Digital Design, Dr. Waleed A. Yousef](https://arabsera.org/courses/digital-design/) | Logic and circuit design from the start (Arabsera) |
 | Verilog and FPGA | [Verilog HDL Tutorial in Arabic](https://www.youtube.com/watch?v=k_qW_56jSmY) | Lesson 1 of 17+; the playlist link is in the video description |
 | CPU design | [MIPS Single-Cycle Design (Arabic)](https://www.youtube.com/watch?v=fr21QyRL4G0) | Lecture based on the Harris and Harris book |
 | Digital IC design | [Digital Integrated Circuit Design, Dr. Hesham Omran](https://www.youtube.com/playlist?list=PLMSBalys69yzvAKErDt7tT7O-iIKPlOCP) | University lectures: CMOS, layout, timing and interconnects |
