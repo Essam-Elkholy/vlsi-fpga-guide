@@ -102,7 +102,7 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 
 - **Role:** Founder, Redwood EDA; creator of Makerchip
 - **Why follow:** Build a RISC-V CPU core in the browser with TL-Verilog
-- **Links:** [LinkedIn](https://www.linkedin.com/in/steve-hoover-a44b607/) · [Course](https://www.edx.org/learn/design/the-linux-foundation-building-a-risc-v-cpu-core) · [Training](https://www.redwoodeda.com/publications)
+- **Links:** [LinkedIn](https://www.linkedin.com/in/steve-hoover-a44b607/) · [Course](https://github.com/stevehoover/LF-Building-a-RISC-V-CPU-Core-Course/blob/main/course.md) · [Training](https://www.redwoodeda.com/publications)
 - **Score:** 85
 
 ### Janakiraman V.
