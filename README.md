@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="index.md"><img src="https://img.shields.io/badge/people-168-1F6F73?style=flat-square" alt="people: 168"></a>
-  <a href="best-material-by-field.md"><img src="https://img.shields.io/badge/study%20sources-93-B4552A?style=flat-square" alt="study sources: 93"></a>
+  <a href="best-material-by-field.md"><img src="https://img.shields.io/badge/study%20sources-92-B4552A?style=flat-square" alt="study sources: 92"></a>
   <a href="#pick-your-field"><img src="https://img.shields.io/badge/fields-8-3D4F7C?style=flat-square" alt="fields: 8"></a>
   <a href="#contributing"><img src="https://img.shields.io/badge/pull%20requests-welcome-6B6A2E?style=flat-square" alt="pull requests: welcome"></a>
 </p>
@@ -88,7 +88,7 @@
   </tr>
   <tr>
     <td><b>Physical Design and STA</b></td>
-    <td><a href="https://www.eng.biu.ac.il/temanad/digital-vlsi-design/">Adam Teman: Digital VLSI Design</a></td>
+    <td><a href="https://enicslabs.com/academic-courses/dvd-english/">Adam Teman: Digital VLSI Design</a></td>
     <td align="center"><a href="best-material-by-field.md#physical-design-sta-and-rtl-to-gdsii">15</a></td>
     <td align="center"><a href="index.md#physical-design-sta-and-rtl-to-gdsii">22</a></td>
   </tr>
@@ -119,7 +119,7 @@
   <tr>
     <td><b>Chip Industry News</b></td>
     <td><a href="https://www.youtube.com/@Asianometry">Asianometry</a></td>
-    <td align="center"><a href="best-material-by-field.md#semiconductor-industry">7</a></td>
+    <td align="center"><a href="best-material-by-field.md#semiconductor-industry">6</a></td>
     <td align="center"><a href="index.md#semiconductor-industry">8</a></td>
   </tr>
 </table>
