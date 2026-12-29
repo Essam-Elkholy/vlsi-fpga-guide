@@ -2,7 +2,7 @@
 
 A worldwide index of people who share useful VLSI material (**168 entries**), with the largest share for digital design.
 
-**Last reviewed:** 26 December 2026
+**Last reviewed:** 29 December 2026
 
 [Home](README.md) · [Best material by field](best-material-by-field.md) · [How the scores work](scoring.md)
 
@@ -145,10 +145,10 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 ### Jordan Christman
 
 - **Role:** FPGA and VHDL instructor
-- **Why follow:** 14 courses on VHDL, Vivado and digital circuits
-- **Links:** [Udemy](https://www.udemy.com/user/jordanchristman/)
+- **Why follow:** Beginner courses on VHDL and FPGA development
+- **Links:** [Instructor page](https://fedevel.com/instructors/jordan-christman)
 - **Score:** 83
-- **Public reach:** 58K Udemy students (older capture)
+- **Public reach:** 60K+ students (instructor page)
 
 ### Rahul Behl
 
@@ -211,7 +211,7 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 
 - **Role:** Professor, IISc Bangalore
 - **Why follow:** Digital System Design with PLDs and FPGAs course
-- **Links:** [Course](https://nptel.ac.in/courses/117/108/117108040/)
+- **Links:** [Course](https://nptel.ac.in/courses/117108040)
 - **Score:** 81
 
 ### Luke Wren
@@ -517,8 +517,8 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 ### Sweety Pinjani
 
 - **Role:** Formal verification engineer, Intel (per profile); 13+ years
-- **Why follow:** 100 Days Verification Challenge, formal FIFO guide and blog
-- **Links:** [LinkedIn](https://www.linkedin.com/in/sweetypinjani/) · [Blog](https://onlyvlsi.wordpress.com/)
+- **Why follow:** 100 Days Verification Challenge and formal FIFO guide
+- **Links:** [LinkedIn](https://www.linkedin.com/in/sweetypinjani/)
 - **Score:** 86
 - **Public reach:** 38K LinkedIn followers
 
@@ -776,7 +776,7 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 
 - **Role:** Professor, Bar-Ilan University
 - **Why follow:** Complete Digital VLSI Design course, RTL to GDS
-- **Links:** [Course](https://www.eng.biu.ac.il/temanad/digital-vlsi-design/) · [YouTube](https://www.youtube.com/playlist?list=PLZU5hLL_713x0_AV_rVbay0pWmED7992G)
+- **Links:** [Course](https://enicslabs.com/academic-courses/dvd-english/) · [YouTube](https://www.youtube.com/playlist?list=PLZU5hLL_713x0_AV_rVbay0pWmED7992G)
 - **Score:** 88
 - **Activity:** Course updated 2024
 
@@ -820,8 +820,8 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 ### Yao-Wen Chang
 
 - **Role:** Professor, National Taiwan University
-- **Why follow:** VLSI Design Automation lecture notes: floorplanning, placement and routing
-- **Links:** [Lecture notes](http://cc.ee.ntu.edu.tw/~ywchang/Courses/EDA/lec1.pdf)
+- **Why follow:** Design automation lecture notes: partitioning, placement and routing
+- **Links:** [Introduction](http://cc.ee.ntu.edu.tw/~ywchang/Courses/EDA/lec1.pdf) · [Placement](http://cc.ee.ntu.edu.tw/~ywchang/Courses/EDA/lec5.pdf) · [Routing](http://cc.ee.ntu.edu.tw/~ywchang/Courses/EDA/lec6.pdf)
 - **Score:** 84
 
 ### Prince Gupta
@@ -897,7 +897,7 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 ### Sanjay Vidhyadharan
 
 - **Role:** VLSI educator
-- **Why follow:** Advanced VLSI Design lecture notes, including STA
+- **Why follow:** Lecture slides on static timing analysis
 - **Links:** [Lecture](https://sanjayvidhyadharan.in/wp-content/uploads/2023/08/Lec-05_STA-1.pdf)
 - **Score:** 74
 - **Activity:** 2023-24 course
@@ -906,9 +906,9 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 
 - **Role:** IC design professional; ex-NXP, Intel and Qualcomm
 - **Why follow:** Free Foundations of Static Timing Analysis course
-- **Links:** [Udemy](https://www.udemy.com/course/foundations-of-static-timing-analysis-part-2/)
+- **Links:** [Part 1](https://www.udemy.com/course/foundations-of-static-timing-analysis-part-1/) · [Part 2](https://www.udemy.com/course/foundations-of-static-timing-analysis-part-2/)
 - **Score:** 70
-- **Public reach:** 1,345 Udemy students
+- **Public reach:** 1,568 Udemy students
 
 ## Design for Test (DFT)
 
@@ -931,8 +931,8 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 ### Santosh Biswas
 
 - **Role:** Professor, IIT Guwahati
-- **Why follow:** VLSI Design Verification and Test course
-- **Links:** [Course](https://nptel.ac.in/courses/106/103/106103016/) · [Second course](https://nptel.ac.in/courses/106/103/106103116/)
+- **Why follow:** Two courses on VLSI design verification and test
+- **Links:** [Video course](https://nptel.ac.in/courses/106103116) · [Second course](https://nptel.ac.in/courses/106103016)
 - **Score:** 84
 
 ### Vishwani D. Agrawal
@@ -946,7 +946,7 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 
 - **Role:** Professor, IIT Bombay
 - **Why follow:** VLSI testing and verification lectures and slides
-- **Links:** [Slides](https://www.ee.iitb.ac.in/~viren/Courses/2012/EE709/Lecture1-Introduction.pdf)
+- **Links:** [Course slides](https://www.ee.iitb.ac.in/~viren/Courses/2012/EE709.htm)
 - **Score:** 80
 - **Activity:** Older course (2012)
 
@@ -1128,16 +1128,16 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 
 - **Role:** Associate Professor, Ain Shams University; CTO
 - **Why follow:** Analog and digital IC courses
-- **Links:** [LinkedIn](https://www.linkedin.com/in/omranh/) · [Digital course](https://www.youtube.com/playlist?list=PLMSBalys69yzvAKErDt7tT7O-iIKPlOCP)
+- **Links:** [LinkedIn](https://www.linkedin.com/in/omranh/) · [Analog course](https://www.youtube.com/playlist?list=PLMSBalys69yzp1vrmnYAmpRFiptbuGuaj) · [Digital course](https://www.youtube.com/playlist?list=PLMSBalys69yzvAKErDt7tT7O-iIKPlOCP)
 - **Score:** 81
 
 ### R. S. Ashwin Kumar
 
 - **Role:** Faculty, IIT Kanpur
-- **Why follow:** High-frequency analog and mixed-signal courses with video
-- **Links:** [Course](https://home.iitk.ac.in/~ashwinrs/2024_EE613A.html)
+- **Why follow:** Recorded courses on analog, high-frequency and mixed-signal IC design
+- **Links:** [Courses](https://home.iitk.ac.in/~ashwinrs/teaching.html)
 - **Score:** 81
-- **Activity:** 2024 course
+- **Activity:** 2026 courses
 
 ### Amit Bar
 
@@ -1309,7 +1309,7 @@ More: [Channels and Community Resources](#channels-and-community-resources) · [
 
 - **Role:** Founder, TechoVedas; ex-GlobalFoundries
 - **Why follow:** Daily semiconductor, VLSI and career explainers
-- **Links:** [LinkedIn](https://www.linkedin.com/in/kumar-priyadarshi-b0a2a7a2/) · [Website](https://techovedas.com/)
+- **Links:** [LinkedIn](https://www.linkedin.com/in/kumar-priyadarshi-b0a2a7a2/)
 - **Score:** 86
 - **Public reach:** 49K LinkedIn followers
 - **Activity:** Active 2026
