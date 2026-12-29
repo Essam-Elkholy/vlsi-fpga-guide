@@ -26,7 +26,7 @@ The strongest starting points in each field. For a longer list, see [Best Materi
 | Digital design | [Nand to Tetris](https://www.nand2tetris.org/) | Build a full computer from simple gates |
 | FPGA | [Nandland](https://nandland.com/) | Beginner Verilog, VHDL and FPGA lessons |
 | FPGA | [ZipCPU Tutorial](https://zipcpu.com/tutorial/) | Verilog together with formal verification |
-| RISC-V and CPU design | [Building a RISC-V CPU Core](https://www.edx.org/learn/design/the-linux-foundation-building-a-risc-v-cpu-core) | Short hands-on course in the browser |
+| RISC-V and CPU design | [Building a RISC-V CPU Core](https://siliconfromscratch.com/) | Short hands-on course in the browser |
 | RISC-V and CPU design | [learn-fpga](https://github.com/BrunoLevy/learn-fpga) | From a blinking LED to a RISC-V CPU |
 | Verification | [Doulos KnowHow videos](https://www.doulos.com/knowhow/video-gallery/) | Clear UVM and SystemVerilog lessons |
 | Verification | [Verification Academy](https://verificationacademy.com/) | UVM, coverage and formal courses |
