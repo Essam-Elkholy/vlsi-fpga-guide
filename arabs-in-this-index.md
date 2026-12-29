@@ -18,7 +18,7 @@ For a much wider list, see [Arab Digital IC Engineers](arab-digital-ic-dataset.m
 
 - **Role:** Associate Professor, Ain Shams University; CTO
 - **Why follow:** Analog and digital IC courses
-- **Links:** [LinkedIn](https://www.linkedin.com/in/omranh/) · [Digital course](https://www.youtube.com/playlist?list=PLMSBalys69yzvAKErDt7tT7O-iIKPlOCP)
+- **Links:** [LinkedIn](https://www.linkedin.com/in/omranh/) · [Analog course](https://www.youtube.com/playlist?list=PLMSBalys69yzp1vrmnYAmpRFiptbuGuaj) · [Digital course](https://www.youtube.com/playlist?list=PLMSBalys69yzvAKErDt7tT7O-iIKPlOCP)
 
 
 ### Muhammad Aldacher
